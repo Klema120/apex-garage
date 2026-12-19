@@ -1,0 +1,16 @@
+# APEX GARAGE · Изображения
+
+Для обложки и мастерской использован встроенный ImageGen. В public хранятся оптимизированные WebP. Изображения являются иллюстрациями концепции. Портреты и детали из предыдущей версии проекта также демонстрационные.
+
+## coupe.webp и coupe-small.webp
+
+Photorealistic luxury car campaign, a single real iconic late 1980s Porsche 911 Turbo 930 coupe, saturated rich burnt orange tangerine lacquer body with dark trim and black whale tail, black rubber impact bumpers, polished deep dish silver rim black Fuchs wheels, huge round glass headlights softly glowing warm ivory, blank dark plate. STRICTLY isolated car on a genuinely transparent alpha background, absolutely NO scene, no lettering or watermarks, no floor or ground, no gradient. Wide horizontal canvas, full car including tires, mirrors and rear spoiler in frame, car fills width almost edge to edge, very little padding. Perfectly grounded aggressive stance, nose facing LEFT, seen from low slightly below headlight height, front three-quarter view with long visible driver side, enough front visible for the two round headlights, photoreal Porsche 930 proportions. Dark moody studio lighting with huge softly reflected white overhead softbox on the orange hood, very accurate texture and reflections, rim-lit edges of roof, windows smoked dark, sharp tire tread and subtle silver glints, black sculpted shadows, no people. This needs to look like an extraordinarily beautiful analogue studio portrait for a collectible sports car magazine cover.
+
+## stage.webp и studio-small.webp
+
+Photorealistic wide landscape 2.2:1 empty premium automotive photography studio background plate. There is NO vehicle, no text, absolutely no people, no tools. The frame is mostly a midnight-black warm charcoal concrete cyclorama, with atmospheric soft moody warm back-light diffusing in a horizontal mist band across the lower middle of the image. Floor begins at 66 percent from top of frame. Very dark textured asphalt floor, exposed aggregate and patches of polished cement glistening subtly with warm amber raking light reflected across floor, authentic tonal texture, film grain. Deep black edges, faint subtle vertical seams on far industrial walls, upper third fades to near black. Cinematic low key shadows. Low camera almost at knee height, level symmetrical composition for a centered luxury car shoot. No visible light sources or streaks, no lines or markings. Warm neutral color grade, nearly black, elegant, calm, sophisticated, minimalist automotive photography.
+
+## workshop.webp и shop-thumb.webp
+
+Photoreal luxurious automotive editorial photograph, very wide horizontal 16:9 composition. Architectural interior of a pristine premium independent Porsche repair workshop seen through the open service bay, walls charcoal black, subtle amber overhead edge lights and white ceiling tube lights in perspective, tool chests, a burnt orange 1980s 911 Turbo on a two-post lift rear view center left, a dark silver German sports sedan being serviced in a second bay further back, very discreet unrecognizable mechanic in black working in the background. Copper warm light grazes tidy metal surfaces and a smooth concrete floor. Cinematic low key, rich shadow, atmospheric, tasteful. No signage, no watermarks, no text.
+
