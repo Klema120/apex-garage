@@ -17,7 +17,8 @@ export function Booking({
     [busy, setBusy] = useState(false),
     [done, setDone] = useState(false),
     [error, setError] = useState("");
-  const offline = location.protocol === "file:";
+  const offline =
+    location.protocol === "file:" || import.meta.env?.VITE_STATIC_SITE === "true";
   function formatPhone(input: string) {
     const digits = input
       .replace(/\D/g, "")
@@ -81,7 +82,7 @@ export function Booking({
             ? "Сохраните файл для передачи мастеру."
             : "Мастер уточнит время приема."
           : offline
-            ? "Можно скачать заявку для передачи мастеру."
+            ? "Заполните и скачайте заявку. Передать её мастеру нужно самостоятельно."
             : "Оставьте контакты для согласования визита."}
       </DialogDescription>
       {!done && (
